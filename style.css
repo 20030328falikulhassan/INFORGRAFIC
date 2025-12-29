@@ -1,0 +1,28 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
+html{scroll-behavior:smooth;}
+body{background:#0a1a44;color:white;transition:.3s;}
+body.light{background:white;color:black;}
+body.light .card{background:#f7f8fa;color:black;}
+body.light header, body.light footer{background:#d1d7e0;}
+body.light nav a{color:black;}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px;background:#08132d;position:sticky;top:0;z-index:999;}
+nav a{color:white;margin:0 10px;text-decoration:none;font-weight:bold;transition:.2s;}
+nav a:hover{color:#4da6ff;font-size:18px;}
+.theme-toggle{position:fixed;right:20px;bottom:20px;padding:12px;background:#4da6ff;border:none;border-radius:50%;cursor:pointer;font-size:18px;color:white;}
+.home{text-align:center;padding:100px 20px;}
+.home span{color:#4da6ff;font-weight:700;}
+.profile-photo{width:180px;height:180px;border-radius:50%;object-fit:cover;border:4px solid #1E3A8A;box-shadow:0px 0px 10px rgba(0,0,0,0.4);}
+.profile-photo:hover{transform:scale(1.05);transition:0.3s;}
+.card{width:90%;margin:40px auto;background:#102057;padding:30px;border-radius:10px;transition:.3s;}
+.skill-box{margin:15px 0;}
+.bar{background:white;height:8px;border-radius:5px;}
+.bar span{display:block;background:#4da6ff;height:100%;border-radius:5px;}
+.cv-btn{display:inline-block;padding:10px 20px;background:#4da6ff;color:white;border-radius:5px;text-decoration:none;margin-top:15px;font-weight:bold;}
+.cv-btn:hover{background:white;color:#0a1a44;}
+.project{border-left:4px solid #4da6ff;padding-left:10px;margin:15px 0;}
+#contactForm input, #contactForm textarea{width:100%;padding:10px;margin:10px 0;border-radius:5px;border:none;font-size:16px;}
+#contactForm button{padding:10px 20px;background:#4da6ff;color:white;border:none;border-radius:5px;cursor:pointer;font-weight:bold;}
+#contactForm button:hover{background:white;color:#0f1f52;}
+.fade-in{opacity:0;transform:translateY(20px);transition:1s;}
+.fade-in.visible{opacity:1;transform:translateY(0);}
+footer{text-align:center;padding:20px;background:#08132d;margin-top:20px;}
